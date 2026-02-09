@@ -22,7 +22,12 @@ Frontend developer based in India, currently working with **WordPress** and lear
 ### 🎯 Goals
 - Strengthen frontend fundamentals  
 - Gain real-world experience with WordPress projects  
-- Gradually transition into more advanced Python-based work  
+- Gradually transition into more advanced Python-based work
+
+### 🧩 Featured Project
+- **Personal Expense Tracker (Python)**  
+  A simple Python web application to record expenses and calculate total and category-wise spending.  
+  🔗 Live demo: https://saajiddudekula.pythonanywhere.com/
 
 ### 🌐 Connect with me
 - Portfolio: https://saajiddudekula.com  
