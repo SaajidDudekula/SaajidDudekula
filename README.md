@@ -1,6 +1,6 @@
 ## Hi there 👋 I'm Saajidvali Dudekula
 
-Frontend developer based in India, currently working with **WordPress** and learning **Python** with a focus on data and practical applications.
+Developer based in India, currently working with *Python* with a focus on data and practical applications.
 
 ### 👨‍💻 What I do
 - Build and customize user-friendly frontend interfaces  
@@ -8,7 +8,7 @@ Frontend developer based in India, currently working with **WordPress** and lear
 - Focus on clean UI, responsiveness, and usability  
 
 ### 🌱 Currently learning
-- Python fundamentals  
+- Python 
 - Data Science & Generative AI concepts  
 - Improving problem-solving and backend understanding  
 
@@ -16,7 +16,7 @@ Frontend developer based in India, currently working with **WordPress** and lear
 - HTML, CSS, JavaScript  
 - React (basic understanding)  
 - WordPress  
-- Python (learning)  
+- Python  
 - Git & GitHub  
 
 ### 🎯 Goals
