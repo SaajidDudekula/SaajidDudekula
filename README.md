@@ -27,7 +27,7 @@ Developer based in India, currently working with *Python* with a focus on data a
 ### 🧩 Featured Project
 - **Personal Expense Tracker (Python)**  
   A simple Python web application to record expenses and calculate total and category-wise spending.  
-  🔗 Live demo: https://saajiddudekula.pythonanywhere.com/
+  🔗 
 
 ### 🌐 Connect with me
 - Portfolio: https://saajiddudekula.com  
